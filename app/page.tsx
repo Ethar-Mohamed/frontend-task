@@ -22,7 +22,7 @@ export default function ScoutLandingPage() {
         <FeaturesSection />
         <TestimonialSection /> 
         <PricingSection />  
-        <DedicatedSupportSection />
+        {/* <DedicatedSupportSection /> */}
       </main>
       <Footer />
     </div>

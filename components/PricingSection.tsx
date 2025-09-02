@@ -1,4 +1,6 @@
-  export default function PricingSection() {
+  
+import DedicatedSupportSection from "../components/DedicatedSupportSection"
+export default function PricingSection() {
   return (
     <section className="relative bg-[#0a0a0a] text-white py-20 overflow-hidden">
       {/* Top blurred gradient */}
@@ -110,6 +112,7 @@
           </ul>
         </div>
       </div>
+      <DedicatedSupportSection/>
     </section>
   );
 }
